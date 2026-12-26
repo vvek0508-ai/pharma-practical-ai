@@ -1,0 +1,645 @@
+﻿{
+    "electives":  [
+                      {
+                          "Semester":  "2",
+                          "Elective Course Code Family":  "BP212P SEC",
+                          "Options listed in syllabus":  "Communication Skills; Mental Well-Being, Stress \u0026 Conflict Management; Fundamentals of Computer Operations",
+                          "Selection note":  "Select one SEC option as applicable"
+                      },
+                      {
+                          "Semester":  "3",
+                          "Elective Course Code Family":  "BP312P AEC",
+                          "Options listed in syllabus":  "Nutraceuticals and Functional Foods; Food Analysis; Yoga and Life Sciences",
+                          "Selection note":  "Select one AEC option"
+                      },
+                      {
+                          "Semester":  "6",
+                          "Elective Course Code Family":  "BP610P SEC",
+                          "Options listed in syllabus":  "Computer-Aided Drug Design; Analytical Method Development and Validation; Principles of Preclinical Studies",
+                          "Selection note":  "Select one SEC option"
+                      },
+                      {
+                          "Semester":  "6",
+                          "Elective Course Code Family":  "BP611P VAC",
+                          "Options listed in syllabus":  "Professional Skills; Process Analytical Technology (PAT) and QbD in Formulation Science",
+                          "Selection note":  "Select one VAC option"
+                      },
+                      {
+                          "Semester":  "8",
+                          "Elective Course Code Family":  "BP809P VAC",
+                          "Options listed in syllabus":  "Cleaning Validation; Basic Training in Aseptic Handling Techniques; Impurity Profiling",
+                          "Selection note":  "Select one VAC option"
+                      }
+                  ],
+    "pilotAudit":  [
+                       {
+                           "Subject":  "Human Anatomy",
+                           "Filename":  "Human Anatomy and Physiology - I Practical book (PV).pdf",
+                           "Pages":  "28",
+                           "Extracted text characters":  "0",
+                           "Extraction status":  "Likely scanned",
+                           "Next processing":  "OCR required",
+                           "Evidence / notes":  "Title indicates practical book; experiment list not extracted"
+                       },
+                       {
+                           "Subject":  "Human Anatomy",
+                           "Filename":  "Laboratory manual for Anotomy and Physiology book.pdf",
+                           "Pages":  "751",
+                           "Extracted text characters":  "1234437",
+                           "Extraction status":  "Text-readable",
+                           "Next processing":  "Contents/experiment mapping pending",
+                           "Evidence / notes":  "Extracted headings include anatomical language, organs/body cavities, microscope, cells/cell cycle, transport across plasma membrane; broad A\u0026P lab manual"
+                       },
+                       {
+                           "Subject":  "Human Anatomy",
+                           "Filename":  "Remedial Biology lab Manual study pharmacy.pdf",
+                           "Pages":  "36",
+                           "Extracted text characters":  "0",
+                           "Extraction status":  "Likely scanned",
+                           "Next processing":  "OCR required",
+                           "Evidence / notes":  "Title indicates remedial biology; experiment list not extracted"
+                       },
+                       {
+                           "Subject":  "Microbiology",
+                           "Filename":  "microbiology 3rd semester practical.pdf",
+                           "Pages":  "53",
+                           "Extracted text characters":  "0",
+                           "Extraction status":  "Likely scanned",
+                           "Next processing":  "OCR required",
+                           "Evidence / notes":  "Title indicates semester practical manual; experiment list not extracted"
+                       },
+                       {
+                           "Subject":  "Microbiology",
+                           "Filename":  "microbiology practical hand book.pdf",
+                           "Pages":  "63",
+                           "Extracted text characters":  "1323",
+                           "Extraction status":  "Partially text-readable",
+                           "Next processing":  "OCR required for reliable audit",
+                           "Evidence / notes":  "Pages show CamScanner markers; text layer is minimal and unreliable"
+                       },
+                       {
+                           "Subject":  "Microbiology",
+                           "Filename":  "P\u0027ceutical microbiology lab Manual study pharmacy.pdf",
+                           "Pages":  "29",
+                           "Extracted text characters":  "0",
+                           "Extraction status":  "Likely scanned",
+                           "Next processing":  "OCR required",
+                           "Evidence / notes":  "Title indicates pharmaceutical microbiology lab manual"
+                       },
+                       {
+                           "Subject":  "Microbiology",
+                           "Filename":  "Pharmacutical Microbiology, Practical , Lab Mannual ...kT.pdf",
+                           "Pages":  "29",
+                           "Extracted text characters":  "0",
+                           "Extraction status":  "Likely scanned",
+                           "Next processing":  "OCR required",
+                           "Evidence / notes":  "Title indicates pharmaceutical microbiology practical manual"
+                       },
+                       {
+                           "Subject":  "Microbiology",
+                           "Filename":  "Practical hand book microbiology.pdf",
+                           "Pages":  "876",
+                           "Extracted text characters":  "3017622",
+                           "Extraction status":  "Text-readable",
+                           "Next processing":  "Contents/experiment mapping pending",
+                           "Evidence / notes":  "Large general microbiology reference; not necessarily aligned to B.Pharm practical syllabus"
+                       }
+                   ],
+    "courseCoverage":  [
+                           {
+                               "Semester":  "1",
+                               "Course Code":  "BP107P",
+                               "Practical Course":  "General Pharmacy (Practical)",
+                               "Extraction Status":  "Extracted",
+                               "Coverage / Note":  "16 syllabus items located",
+                               "Printed Syllabus Page":  "p.57"
+                           },
+                           {
+                               "Semester":  "1",
+                               "Course Code":  "BP108P",
+                               "Practical Course":  "Healthcare Psychology and Communication Skills (Practical)",
+                               "Extraction Status":  "Partial",
+                               "Coverage / Note":  "3 role-play activities located; list continuation pending",
+                               "Printed Syllabus Page":  "p.58"
+                           },
+                           {
+                               "Semester":  "1",
+                               "Course Code":  "BP109P",
+                               "Practical Course":  "Human Anatomy, Physiology and Pathophysiology I (Practical)",
+                               "Extraction Status":  "Pending",
+                               "Coverage / Note":  "Detailed experiment list not yet extracted",
+                               "Printed Syllabus Page":  "p.60"
+                           },
+                           {
+                               "Semester":  "1",
+                               "Course Code":  "BP110P",
+                               "Practical Course":  "Introduction to Pharmacognosy (Practical)",
+                               "Extraction Status":  "Partial",
+                               "Coverage / Note":  "4 items located; syllabus requires minimum 12",
+                               "Printed Syllabus Page":  "p.62"
+                           },
+                           {
+                               "Semester":  "1",
+                               "Course Code":  "BP111P",
+                               "Practical Course":  "Pharmaceutical Inorganic and Analytical Chemistry (Practical)",
+                               "Extraction Status":  "Partial",
+                               "Coverage / Note":  "Limit-test and inorganic-preparation sections located; verify continuation",
+                               "Printed Syllabus Page":  "p.64"
+                           },
+                           {
+                               "Semester":  "2",
+                               "Course Code":  "BP207P",
+                               "Practical Course":  "Biochemistry (Practical)",
+                               "Extraction Status":  "Extracted",
+                               "Coverage / Note":  "14 items located",
+                               "Printed Syllabus Page":  "p.87"
+                           },
+                           {
+                               "Semester":  "2",
+                               "Course Code":  "BP208P",
+                               "Practical Course":  "Human Anatomy, Physiology and Pathophysiology II (Practical)",
+                               "Extraction Status":  "Extracted",
+                               "Coverage / Note":  "15 items located",
+                               "Printed Syllabus Page":  "p.89"
+                           },
+                           {
+                               "Semester":  "2",
+                               "Course Code":  "BP209P",
+                               "Practical Course":  "Pharmaceutical Organic Chemistry (Practical)",
+                               "Extraction Status":  "Extracted with grouping",
+                               "Coverage / Note":  "6 grouped items; minimum 12 experiments required",
+                               "Printed Syllabus Page":  "p.91"
+                           },
+                           {
+                               "Semester":  "2",
+                               "Course Code":  "BP210P",
+                               "Practical Course":  "Pharmacognosy and Phytochemistry (Practical)",
+                               "Extraction Status":  "Extracted",
+                               "Coverage / Note":  "16 items located",
+                               "Printed Syllabus Page":  "p.93"
+                           },
+                           {
+                               "Semester":  "2",
+                               "Course Code":  "BP211P",
+                               "Practical Course":  "Physical Pharmaceutics (Practical)",
+                               "Extraction Status":  "Extracted",
+                               "Coverage / Note":  "15 items located",
+                               "Printed Syllabus Page":  "p.95"
+                           },
+                           {
+                               "Semester":  "3",
+                               "Course Code":  "BP309P–BP311P",
+                               "Practical Course":  "Semester III practical courses",
+                               "Extraction Status":  "Pending",
+                               "Coverage / Note":  "Detailed lists not yet extracted",
+                               "Printed Syllabus Page":  ""
+                           },
+                           {
+                               "Semester":  "4",
+                               "Course Code":  "BP406P–BP410P",
+                               "Practical Course":  "Semester IV practical courses",
+                               "Extraction Status":  "Pending",
+                               "Coverage / Note":  "Detailed lists not yet extracted",
+                               "Printed Syllabus Page":  ""
+                           },
+                           {
+                               "Semester":  "5",
+                               "Course Code":  "BP507P–BP510P",
+                               "Practical Course":  "Semester V practical courses",
+                               "Extraction Status":  "Pending",
+                               "Coverage / Note":  "Detailed lists not yet extracted",
+                               "Printed Syllabus Page":  ""
+                           },
+                           {
+                               "Semester":  "6",
+                               "Course Code":  "BP608P–BP609P",
+                               "Practical Course":  "Semester VI practical courses",
+                               "Extraction Status":  "Pending",
+                               "Coverage / Note":  "Detailed lists not yet extracted",
+                               "Printed Syllabus Page":  ""
+                           },
+                           {
+                               "Semester":  "7",
+                               "Course Code":  "BP709P",
+                               "Practical Course":  "Semester VII practical course",
+                               "Extraction Status":  "Pending",
+                               "Coverage / Note":  "Detailed list not yet extracted",
+                               "Printed Syllabus Page":  ""
+                           },
+                           {
+                               "Semester":  "8",
+                               "Course Code":  "BP807P–BP809P",
+                               "Practical Course":  "Semester VIII practical courses/elective",
+                               "Extraction Status":  "Pending",
+                               "Coverage / Note":  "Detailed lists not yet extracted",
+                               "Printed Syllabus Page":  ""
+                           }
+                       ],
+    "courses":  [
+                    {
+                        "Semester":  "1",
+                        "Course Code":  "BP107P",
+                        "Course Title":  "General Pharmacy (Practical)",
+                        "Course Type":  "Core Practical",
+                        "Hours/Week":  "3",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-I"
+                    },
+                    {
+                        "Semester":  "1",
+                        "Course Code":  "BP108P",
+                        "Course Title":  "Healthcare Psychology and Communication Skills (Practical)",
+                        "Course Type":  "Core Practical",
+                        "Hours/Week":  "2",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-I"
+                    },
+                    {
+                        "Semester":  "1",
+                        "Course Code":  "BP109P",
+                        "Course Title":  "Human Anatomy, Physiology and Pathophysiology I (Practical)",
+                        "Course Type":  "Core Practical",
+                        "Hours/Week":  "3",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-I"
+                    },
+                    {
+                        "Semester":  "1",
+                        "Course Code":  "BP110P",
+                        "Course Title":  "Introduction to Pharmacognosy (Practical)",
+                        "Course Type":  "Core Practical",
+                        "Hours/Week":  "3",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-I"
+                    },
+                    {
+                        "Semester":  "1",
+                        "Course Code":  "BP111P",
+                        "Course Title":  "Pharmaceutical Inorganic and Analytical Chemistry (Practical)",
+                        "Course Type":  "Core Practical",
+                        "Hours/Week":  "3",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-I"
+                    },
+                    {
+                        "Semester":  "2",
+                        "Course Code":  "BP207P",
+                        "Course Title":  "Biochemistry (Practical)",
+                        "Course Type":  "Core Practical",
+                        "Hours/Week":  "3",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-II"
+                    },
+                    {
+                        "Semester":  "2",
+                        "Course Code":  "BP208P",
+                        "Course Title":  "Human Anatomy, Physiology and Pathophysiology II (Practical)",
+                        "Course Type":  "Core Practical",
+                        "Hours/Week":  "3",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-II"
+                    },
+                    {
+                        "Semester":  "2",
+                        "Course Code":  "BP209P",
+                        "Course Title":  "Pharmaceutical Organic Chemistry (Practical)",
+                        "Course Type":  "Core Practical",
+                        "Hours/Week":  "3",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-II"
+                    },
+                    {
+                        "Semester":  "2",
+                        "Course Code":  "BP210P",
+                        "Course Title":  "Pharmacognosy and Phytochemistry (Practical)",
+                        "Course Type":  "Core Practical",
+                        "Hours/Week":  "3",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-II"
+                    },
+                    {
+                        "Semester":  "2",
+                        "Course Code":  "BP211P",
+                        "Course Title":  "Physical Pharmaceutics (Practical)",
+                        "Course Type":  "Core Practical",
+                        "Hours/Week":  "3",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-II"
+                    },
+                    {
+                        "Semester":  "2",
+                        "Course Code":  "BP212P SEC1",
+                        "Course Title":  "Communication Skills",
+                        "Course Type":  "SEC Elective",
+                        "Hours/Week":  "2",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-II"
+                    },
+                    {
+                        "Semester":  "2",
+                        "Course Code":  "BP212P SEC2",
+                        "Course Title":  "Mental Well-Being, Stress \u0026 Conflict Management",
+                        "Course Type":  "SEC Elective",
+                        "Hours/Week":  "2",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-II"
+                    },
+                    {
+                        "Semester":  "2",
+                        "Course Code":  "BP212P SEC3",
+                        "Course Title":  "Fundamentals of Computer Operations",
+                        "Course Type":  "SEC Elective",
+                        "Hours/Week":  "2",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-II"
+                    },
+                    {
+                        "Semester":  "3",
+                        "Course Code":  "BP309P",
+                        "Course Title":  "General Pharmacology (Practical)",
+                        "Course Type":  "Core Practical",
+                        "Hours/Week":  "4",
+                        "Credits":  "2",
+                        "Syllabus Table":  "Table-III"
+                    },
+                    {
+                        "Semester":  "3",
+                        "Course Code":  "BP310P",
+                        "Course Title":  "Heterocyclic Compounds and Stereochemistry (Practical)",
+                        "Course Type":  "Core Practical",
+                        "Hours/Week":  "4",
+                        "Credits":  "2",
+                        "Syllabus Table":  "Table-III"
+                    },
+                    {
+                        "Semester":  "3",
+                        "Course Code":  "BP311P",
+                        "Course Title":  "Pharmaceutical Dosage Forms I (Practical)",
+                        "Course Type":  "Core Practical",
+                        "Hours/Week":  "3",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-III"
+                    },
+                    {
+                        "Semester":  "3",
+                        "Course Code":  "BP312P AEC1",
+                        "Course Title":  "Nutraceuticals and Functional Foods",
+                        "Course Type":  "AEC Elective",
+                        "Hours/Week":  "2",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-III"
+                    },
+                    {
+                        "Semester":  "3",
+                        "Course Code":  "BP312P AEC2",
+                        "Course Title":  "Food Analysis",
+                        "Course Type":  "AEC Elective",
+                        "Hours/Week":  "2",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-III"
+                    },
+                    {
+                        "Semester":  "3",
+                        "Course Code":  "BP312P AEC3",
+                        "Course Title":  "Yoga and Life Sciences",
+                        "Course Type":  "AEC Elective",
+                        "Hours/Week":  "2",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-III"
+                    },
+                    {
+                        "Semester":  "4",
+                        "Course Code":  "BP406P",
+                        "Course Title":  "Herbal Drug Technology (Practical)",
+                        "Course Type":  "Core Practical",
+                        "Hours/Week":  "3",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-IV"
+                    },
+                    {
+                        "Semester":  "4",
+                        "Course Code":  "BP407P",
+                        "Course Title":  "Medicinal Chemistry (Practical)",
+                        "Course Type":  "Core Practical",
+                        "Hours/Week":  "3",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-IV"
+                    },
+                    {
+                        "Semester":  "4",
+                        "Course Code":  "BP408P",
+                        "Course Title":  "Pharmaceutical Biotechnology (Practical)",
+                        "Course Type":  "Core Practical",
+                        "Hours/Week":  "3",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-IV"
+                    },
+                    {
+                        "Semester":  "4",
+                        "Course Code":  "BP409P",
+                        "Course Title":  "Social Pharmacy and Public Health (Practical)",
+                        "Course Type":  "Core Practical",
+                        "Hours/Week":  "2",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-IV"
+                    },
+                    {
+                        "Semester":  "4",
+                        "Course Code":  "BP410P",
+                        "Course Title":  "Systemic Pharmacology I (Practical)",
+                        "Course Type":  "Core Practical",
+                        "Hours/Week":  "3",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-IV"
+                    },
+                    {
+                        "Semester":  "4",
+                        "Course Code":  "BP411I",
+                        "Course Title":  "Internship (Mandatory)",
+                        "Course Type":  "Internship",
+                        "Hours/Week":  "8",
+                        "Credits":  "4",
+                        "Syllabus Table":  "Table-IV"
+                    },
+                    {
+                        "Semester":  "5",
+                        "Course Code":  "BP507P",
+                        "Course Title":  "Biomedicinal Chemistry (Practical)",
+                        "Course Type":  "Core Practical",
+                        "Hours/Week":  "4",
+                        "Credits":  "2",
+                        "Syllabus Table":  "Table-V"
+                    },
+                    {
+                        "Semester":  "5",
+                        "Course Code":  "BP508P",
+                        "Course Title":  "Industrial Pharmacognosy (Practical)",
+                        "Course Type":  "Core Practical",
+                        "Hours/Week":  "3",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-V"
+                    },
+                    {
+                        "Semester":  "5",
+                        "Course Code":  "BP509P",
+                        "Course Title":  "Pharmaceutical Dosage Form II (Practical)",
+                        "Course Type":  "Core Practical",
+                        "Hours/Week":  "3",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-V"
+                    },
+                    {
+                        "Semester":  "5",
+                        "Course Code":  "BP510P",
+                        "Course Title":  "Systemic Pharmacology II (Practical)",
+                        "Course Type":  "Core Practical",
+                        "Hours/Week":  "4",
+                        "Credits":  "2",
+                        "Syllabus Table":  "Table-V"
+                    },
+                    {
+                        "Semester":  "6",
+                        "Course Code":  "BP608P",
+                        "Course Title":  "Biopharmaceutics and Pharmacokinetics (Practical)",
+                        "Course Type":  "Core Practical",
+                        "Hours/Week":  "3",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-VI"
+                    },
+                    {
+                        "Semester":  "6",
+                        "Course Code":  "BP609P",
+                        "Course Title":  "Pharmaceutical Analysis (Practical)",
+                        "Course Type":  "Core Practical",
+                        "Hours/Week":  "4",
+                        "Credits":  "2",
+                        "Syllabus Table":  "Table-VI"
+                    },
+                    {
+                        "Semester":  "6",
+                        "Course Code":  "BP610P SEC1",
+                        "Course Title":  "Computer-Aided Drug Design",
+                        "Course Type":  "SEC Elective",
+                        "Hours/Week":  "2",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-VI"
+                    },
+                    {
+                        "Semester":  "6",
+                        "Course Code":  "BP610P SEC2",
+                        "Course Title":  "Analytical Method Development and Validation",
+                        "Course Type":  "SEC Elective",
+                        "Hours/Week":  "2",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-VI"
+                    },
+                    {
+                        "Semester":  "6",
+                        "Course Code":  "BP610P SEC3",
+                        "Course Title":  "Principles of Preclinical Studies",
+                        "Course Type":  "SEC Elective",
+                        "Hours/Week":  "2",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-VI"
+                    },
+                    {
+                        "Semester":  "6",
+                        "Course Code":  "BP611P VAC1",
+                        "Course Title":  "Professional Skills",
+                        "Course Type":  "VAC Elective",
+                        "Hours/Week":  "2",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-VI"
+                    },
+                    {
+                        "Semester":  "6",
+                        "Course Code":  "BP611P VAC2",
+                        "Course Title":  "Process Analytical Technology (PAT) and QbD in Formulation Science",
+                        "Course Type":  "VAC Elective",
+                        "Hours/Week":  "2",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-VI"
+                    },
+                    {
+                        "Semester":  "6",
+                        "Course Code":  "BP612I",
+                        "Course Title":  "Internship (Mandatory)",
+                        "Course Type":  "Internship",
+                        "Hours/Week":  "8",
+                        "Credits":  "4",
+                        "Syllabus Table":  "Table-VI"
+                    },
+                    {
+                        "Semester":  "7",
+                        "Course Code":  "BP709P",
+                        "Course Title":  "Modern Analytical Techniques (Practical)",
+                        "Course Type":  "Core Practical",
+                        "Hours/Week":  "3",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-VII"
+                    },
+                    {
+                        "Semester":  "7",
+                        "Course Code":  "BP710RP",
+                        "Course Title":  "Research Project",
+                        "Course Type":  "Research Project",
+                        "Hours/Week":  "",
+                        "Credits":  "6",
+                        "Syllabus Table":  "Table-VII"
+                    },
+                    {
+                        "Semester":  "8",
+                        "Course Code":  "BP807P",
+                        "Course Title":  "Pharmaceutical Marketing Skills (Practical)",
+                        "Course Type":  "Core Practical",
+                        "Hours/Week":  "2",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-VIII"
+                    },
+                    {
+                        "Semester":  "8",
+                        "Course Code":  "BP808P",
+                        "Course Title":  "Sterile Dosage Forms and Novel Drug Delivery System (Practical)",
+                        "Course Type":  "Core Practical",
+                        "Hours/Week":  "4",
+                        "Credits":  "2",
+                        "Syllabus Table":  "Table-VIII"
+                    },
+                    {
+                        "Semester":  "8",
+                        "Course Code":  "BP809P VAC1",
+                        "Course Title":  "Cleaning Validation",
+                        "Course Type":  "VAC Elective",
+                        "Hours/Week":  "2",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-VIII"
+                    },
+                    {
+                        "Semester":  "8",
+                        "Course Code":  "BP809P VAC2",
+                        "Course Title":  "Basic Training in Aseptic Handling Techniques",
+                        "Course Type":  "VAC Elective",
+                        "Hours/Week":  "2",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-VIII"
+                    },
+                    {
+                        "Semester":  "8",
+                        "Course Code":  "BP809P VAC3",
+                        "Course Title":  "Impurity Profiling",
+                        "Course Type":  "VAC Elective",
+                        "Hours/Week":  "2",
+                        "Credits":  "1",
+                        "Syllabus Table":  "Table-VIII"
+                    },
+                    {
+                        "Semester":  "8",
+                        "Course Code":  "BP810RP",
+                        "Course Title":  "Research Project",
+                        "Course Type":  "Research Project",
+                        "Hours/Week":  "",
+                        "Credits":  "6",
+                        "Syllabus Table":  "Table-VIII"
+                    }
+                ]
+}

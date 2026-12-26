@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0D0D0D"/>
+  <rect x="28" y="28" width="456" height="456" rx="92" fill="#16191D" stroke="#2A2F36" stroke-width="4"/>
+  <!-- Soft cyan halo -->
+  <circle cx="256" cy="268" r="148" fill="#D4F1F8" fill-opacity="0.12"/>
+  <!-- Burette / Titration Drop -->
+  <path d="M256 78V134" stroke="#D4F1F8" stroke-width="14" stroke-linecap="round"/>
+  <path d="M236 106H276" stroke="#6AC483" stroke-width="12" stroke-linecap="round"/>
+  <path d="M256 154C256 154 270 174 270 185C270 192.732 263.732 199 256 199C248.268 199 242 192.732 242 185C242 174 256 154 256 154Z" fill="#6AC483"/>
+  <!-- Conical Flask Body -->
+  <path d="M214 208H298M226 208V264L154 388C144.6 404.2 156.3 424 175 424H337C355.7 424 367.4 404.2 358 388L286 264V208" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Titration Liquid inside Flask -->
+  <path d="M188 346L164 386C159.8 393.3 165.1 402 173.5 402H338.5C346.9 402 352.2 393.3 348 386L324 346H188Z" fill="#D4F1F8"/>
+  <path d="M188 346C208 336 232 354 256 346C280 338 304 352 324 346" stroke="#6AC483" stroke-width="8" stroke-linecap="round"/>
+  <!-- Bubbles -->
+  <circle cx="232" cy="376" r="8" fill="#0E2D36"/>
+  <circle cx="276" cy="368" r="6" fill="#6AC483"/>
+  <circle cx="262" cy="386" r="5" fill="#0E2D36"/>
+</svg>

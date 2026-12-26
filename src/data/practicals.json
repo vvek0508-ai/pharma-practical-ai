@@ -1,0 +1,1440 @@
+[
+  {
+    "id": "BP107P-1",
+    "code": "BP107P",
+    "semester": 1,
+    "subject": "Pharmaceutics",
+    "title": "Pharmaceutical Calculations — solutions based on allegation and dilution methods",
+    "status": "completed",
+    "aim": "To perform accurate pharmaceutical calculations for preparing solutions of desired percentage strength using alligation and dilution methods.",
+    "steps": [
+      "Identify the higher concentration (H), lower concentration (L), and required concentration (R).",
+      "Construct the alligation grid: compute parts of stronger solution = (R − L) and parts of weaker solution = (H − R).",
+      "Sum total parts and scale proportionally to the final required volume.",
+      "For single-stock dilution, apply V1 = (C2 × V2) / C1 and verify volume of diluent = V2 − V1.",
+      "Measure volumes at eye level from the lower meniscus and mix thoroughly."
+    ],
+    "viva": []
+  },
+  {
+    "id": "BP107P-2",
+    "code": "BP107P",
+    "semester": 1,
+    "subject": "Pharmaceutics",
+    "title": "Preparation of strong solution of ammonium acetate – IP",
+    "status": "not_started",
+    "aim": "To study and perform: Preparation of strong solution of ammonium acetate – IP (BP107P, Semester 1, Syllabus p.57).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP107P-3",
+    "code": "BP107P",
+    "semester": 1,
+    "subject": "Pharmaceutics",
+    "title": "Preparation of cresol with soap solution – IP",
+    "status": "not_started",
+    "aim": "To study and perform: Preparation of cresol with soap solution – IP (BP107P, Semester 1, Syllabus p.57).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP107P-4",
+    "code": "BP107P",
+    "semester": 1,
+    "subject": "Pharmaceutics",
+    "title": "Preparation of Lugol’s solution – BPC",
+    "status": "completed",
+    "aim": "To prepare and dispense 30 mL of Aqueous Iodine Solution (Lugol's Solution BPC).",
+    "steps": [
+      "Weigh 3.0 g of potassium iodide accurately and dissolve it in approximately 5 mL of purified water in a glass mortar.",
+      "Weigh 1.5 g of iodine crystals (using a watch glass, never metal spatulas) and add to the concentrated KI solution.",
+      "Triturate gently until all iodine dissolves completely into a deep brown triiodide solution.",
+      "Transfer quantitatively into a graduated cylinder and make up the volume to 30 mL with purified water.",
+      "Transfer into a clean, dry amber glass-stoppered bottle and affix a properly formatted dispensing label."
+    ],
+    "viva": [
+      {
+        "id": "viva-5",
+        "difficulty": "Beginner",
+        "question": "Why is potassium iodide essential when preparing Aqueous Iodine Solution (Lugol's Solution) and why should metal spatulas never be used?",
+        "expectedAnswer": "Iodine is poorly soluble in water, so potassium iodide forms water-soluble potassium triiodide (KI3) complex. Metal spatulas must be avoided because elemental iodine reacts with and corrodes metals, contaminating the preparation.",
+        "keyKeywords": [
+          "triiodide",
+          "ki3",
+          "soluble",
+          "complex",
+          "corrode",
+          "metal",
+          "react"
+        ],
+        "examinerHint": "Recall the water solubility of I2 and the halogen reactivity with metals."
+      }
+    ]
+  },
+  {
+    "id": "BP107P-5",
+    "code": "BP107P",
+    "semester": 1,
+    "subject": "Pharmaceutics",
+    "title": "Preparation of Simple Syrup – IP",
+    "status": "completed",
+    "aim": "To prepare and submit 50 g of Simple Syrup as per Indian Pharmacopoeia (IP).",
+    "steps": [
+      "Weigh 33.35 g of sucrose into a clean tared beaker.",
+      "Add about 16 mL of purified water and warm gently on a water bath (below 60 °C) with continuous stirring until completely dissolved.",
+      "Cool to room temperature and adjust the final weight to 50.0 g with purified water.",
+      "Strain through clean muslin cloth if any suspended specks are visible.",
+      "Transfer to a dry, clean bottle and label with storage instructions."
+    ],
+    "viva": [
+      {
+        "id": "viva-6",
+        "difficulty": "Beginner",
+        "question": "How does Simple Syrup IP (66.7% w/w) resist microbial growth without chemical preservatives, and why should it not be boiled vigorously?",
+        "expectedAnswer": "High sucrose concentration (66.7% w/w) exerts high osmotic pressure that dehydrates microbes, making it self-preserving. Vigorous boiling causes caramelization and sucrose inversion into glucose and fructose, darkening the syrup and promoting fermentation if water condenses.",
+        "keyKeywords": [
+          "osmotic",
+          "saturated",
+          "66.7",
+          "dehydrat",
+          "caramel",
+          "inversion",
+          "sucrose"
+        ],
+        "examinerHint": "Mention both water activity/osmotic pressure and thermal decomposition of sucrose."
+      }
+    ]
+  },
+  {
+    "id": "BP107P-6",
+    "code": "BP107P",
+    "semester": 1,
+    "subject": "Pharmaceutics",
+    "title": "Preparation of ORS powder – WHO",
+    "status": "completed",
+    "aim": "To prepare and package 1 sachet (20.5 g) of WHO Low-Osmolarity Oral Rehydration Salts (ORS) powder.",
+    "steps": [
+      "Dry individual salts gently if hygroscopic and weigh each ingredient accurately.",
+      "Sift all powders separately through Sieve No. 60 to achieve uniform particle size.",
+      "Mix using geometric dilution starting with the smallest quantity (KCl 1.5 g) followed by NaCl, trisodium citrate, and finally anhydrous glucose.",
+      "Blend uniformly without vigorous trituration that may cause caking.",
+      "Pack 20.5 g into a tightly sealed moisture-resistant sachet labelled: \"Dissolve entire contents in 1 Litre of clean drinking water; use within 24 hours.\""
+    ],
+    "viva": [
+      {
+        "id": "viva-7",
+        "difficulty": "Intermediate",
+        "question": "Why does WHO ORS contain both sodium chloride and anhydrous glucose in an equimolar ratio?",
+        "expectedAnswer": "Sodium and glucose are co-transported together across the small intestinal brush border via SGLT-1 cotransporters, which drives passive water absorption even during secretory diarrhoea. Trisodium citrate corrects metabolic acidosis.",
+        "keyKeywords": [
+          "sglt",
+          "cotransport",
+          "sodium",
+          "glucose",
+          "water",
+          "absorption",
+          "acidosis"
+        ],
+        "examinerHint": "Recall the intestinal transporter SGLT-1."
+      }
+    ]
+  },
+  {
+    "id": "BP107P-7",
+    "code": "BP107P",
+    "semester": 1,
+    "subject": "Pharmaceutics",
+    "title": "Preparation of effervescent granules – IP",
+    "status": "not_started",
+    "aim": "To study and perform: Preparation of effervescent granules – IP (BP107P, Semester 1, Syllabus p.57).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP107P-8",
+    "code": "BP107P",
+    "semester": 1,
+    "subject": "Pharmaceutics",
+    "title": "Preparation of dusting powder – IP",
+    "status": "not_started",
+    "aim": "To study and perform: Preparation of dusting powder – IP (BP107P, Semester 1, Syllabus p.57).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP107P-9",
+    "code": "BP107P",
+    "semester": 1,
+    "subject": "Pharmaceutics",
+    "title": "Preparation of divided powders – IP",
+    "status": "not_started",
+    "aim": "To study and perform: Preparation of divided powders – IP (BP107P, Semester 1, Syllabus p.57).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP107P-10",
+    "code": "BP107P",
+    "semester": 1,
+    "subject": "Pharmaceutics",
+    "title": "Preparation of glycerogelatin suppository – BPC",
+    "status": "not_started",
+    "aim": "To study and perform: Preparation of glycerogelatin suppository – BPC (BP107P, Semester 1, Syllabus p.57).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP107P-11",
+    "code": "BP107P",
+    "semester": 1,
+    "subject": "Pharmaceutics",
+    "title": "Preparation of cocoa butter suppository – IP",
+    "status": "not_started",
+    "aim": "To study and perform: Preparation of cocoa butter suppository – IP (BP107P, Semester 1, Syllabus p.57).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP107P-12",
+    "code": "BP107P",
+    "semester": 1,
+    "subject": "Pharmaceutics",
+    "title": "Preparation of zinc oxide suppository – IP",
+    "status": "not_started",
+    "aim": "To study and perform: Preparation of zinc oxide suppository – IP (BP107P, Semester 1, Syllabus p.57).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP107P-13",
+    "code": "BP107P",
+    "semester": 1,
+    "subject": "Pharmaceutics",
+    "title": "Preparation of sulphur ointment – IP",
+    "status": "not_started",
+    "aim": "To study and perform: Preparation of sulphur ointment – IP (BP107P, Semester 1, Syllabus p.57).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP107P-14",
+    "code": "BP107P",
+    "semester": 1,
+    "subject": "Pharmaceutics",
+    "title": "Preparation of non-staining iodine ointment with methyl salicylate – BPC",
+    "status": "not_started",
+    "aim": "To study and perform: Preparation of non-staining iodine ointment with methyl salicylate – BPC (BP107P, Semester 1, Syllabus p.57).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP107P-15",
+    "code": "BP107P",
+    "semester": 1,
+    "subject": "Pharmaceutics",
+    "title": "Preparation of iodine gargle – BPC",
+    "status": "not_started",
+    "aim": "To study and perform: Preparation of iodine gargle – BPC (BP107P, Semester 1, Syllabus p.57).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP107P-16",
+    "code": "BP107P",
+    "semester": 1,
+    "subject": "Pharmaceutics",
+    "title": "Preparation of chlorhexidine mouthwash – IP",
+    "status": "not_started",
+    "aim": "To study and perform: Preparation of chlorhexidine mouthwash – IP (BP107P, Semester 1, Syllabus p.57).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP108P-1",
+    "code": "BP108P",
+    "semester": 1,
+    "subject": "Pharmaceutics",
+    "title": "Role play: Counselling a patient with chronic illness",
+    "status": "not_started",
+    "aim": "To study and perform: Role play: Counselling a patient with chronic illness (BP108P, Semester 1, Syllabus p.58).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP108P-2",
+    "code": "BP108P",
+    "semester": 1,
+    "subject": "Pharmaceutics",
+    "title": "Role play: Breaking bad news in a clinical setting",
+    "status": "not_started",
+    "aim": "To study and perform: Role play: Breaking bad news in a clinical setting (BP108P, Semester 1, Syllabus p.58).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP108P-3",
+    "code": "BP108P",
+    "semester": 1,
+    "subject": "Pharmaceutics",
+    "title": "Role play: Empathetic listening in crisis response",
+    "status": "not_started",
+    "aim": "To study and perform: Role play: Empathetic listening in crisis response (BP108P, Semester 1, Syllabus p.58).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP110P-1",
+    "code": "BP110P",
+    "semester": 1,
+    "subject": "Pharmacognosy",
+    "title": "Morphological study of medicinal plants (as mentioned in Unit V Theory)",
+    "status": "not_started",
+    "aim": "To study and perform: Morphological study of medicinal plants (as mentioned in Unit V Theory) (BP110P, Semester 1, Syllabus p.62).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP110P-2",
+    "code": "BP110P",
+    "semester": 1,
+    "subject": "Pharmacognosy",
+    "title": "Organoleptic evaluation and powder microscopical characters of Tulsi and Ashwagandha",
+    "status": "not_started",
+    "aim": "To study and perform: Organoleptic evaluation and powder microscopical characters of Tulsi and Ashwagandha (BP110P, Semester 1, Syllabus p.62).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP110P-3",
+    "code": "BP110P",
+    "semester": 1,
+    "subject": "Pharmacognosy",
+    "title": "Organoleptic evaluation and powder microscopical characters of Amla and Arjuna",
+    "status": "not_started",
+    "aim": "To study and perform: Organoleptic evaluation and powder microscopical characters of Amla and Arjuna (BP110P, Semester 1, Syllabus p.62).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP110P-4",
+    "code": "BP110P",
+    "semester": 1,
+    "subject": "Pharmacognosy",
+    "title": "Organoleptic evaluation and powder microscopical characters of Turmeric and Psyllium husk",
+    "status": "not_started",
+    "aim": "To study and perform: Organoleptic evaluation and powder microscopical characters of Turmeric and Psyllium husk (BP110P, Semester 1, Syllabus p.62).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP111P-1",
+    "code": "BP111P",
+    "semester": 1,
+    "subject": "Pharmaceutical Chemistry",
+    "title": "Limit test and modified limit test for Chloride as per Indian Pharmacopoeia",
+    "status": "completed",
+    "aim": "To perform the IP Limit Test for Chloride on the given pharmaceutical sample (e.g., Sodium Bicarbonate / Magnesium Sulphate) and compare turbidity against standard chloride solution.",
+    "steps": [
+      "Label two clean, matched 50 mL Nessler cylinders as \"Test (T)\" and \"Standard (S)\".",
+      "In Cylinder T, dissolve the specified quantity of sample in distilled water (approx. 25 mL); in Cylinder S, pipette 1.0 mL of standard chloride solution (25 ppm Cl−).",
+      "Add 10 mL of dilute nitric acid to both cylinders and dilute each to the 50 mL mark with distilled water.",
+      "Add 1.0 mL of 0.1 M silver nitrate solution to each cylinder, stir immediately with separate glass rods, and allow to stand protected from light for 5 minutes.",
+      "Compare opalescence vertically and laterally against a dark background."
+    ],
+    "viva": [
+      {
+        "id": "viva-1",
+        "difficulty": "Beginner",
+        "question": "Why is dilute nitric acid added in the Indian Pharmacopoeia Limit Test for Chloride?",
+        "expectedAnswer": "Dilute nitric acid creates an acidic medium that makes silver chloride insoluble and prevents precipitation of other interfering acid radicals such as carbonates, phosphates, and oxalates with silver nitrate.",
+        "keyKeywords": [
+          "acidic",
+          "insoluble",
+          "carbonate",
+          "phosphate",
+          "interfering",
+          "precipitat",
+          "silver chloride"
+        ],
+        "examinerHint": "Think about what else silver nitrate could precipitate in neutral or alkaline water."
+      }
+    ]
+  },
+  {
+    "id": "BP111P-2",
+    "code": "BP111P",
+    "semester": 1,
+    "subject": "Pharmaceutical Chemistry",
+    "title": "Limit test and modified limit test for sulphate as per Indian Pharmacopoeia",
+    "status": "completed",
+    "aim": "To perform the Limit Test for Sulphate on the given inorganic sample as per Indian Pharmacopoeia.",
+    "steps": [
+      "Label two matched 50 mL Nessler cylinders as \"Test\" and \"Standard\".",
+      "Dissolve the specified sample mass in 15 mL distilled water in Test; place 1.0 mL standard sulphate solution in Standard.",
+      "Add 2.0 mL of dilute HCl to both and dilute to 45 mL with distilled water.",
+      "Add 5.0 mL of freshly prepared Barium Sulphate Reagent to each cylinder, stir immediately, and let stand for 5 minutes.",
+      "Compare turbidity against a black surface."
+    ],
+    "viva": [
+      {
+        "id": "viva-2",
+        "difficulty": "Intermediate",
+        "question": "What are the exact functions of ethanol and potassium sulphate inside Barium Sulphate Reagent IP?",
+        "expectedAnswer": "Ethanol prevents supersaturation and keeps barium sulphate particles finely suspended, while trace potassium sulphate acts as seeding nuclei to accelerate uniform precipitation.",
+        "keyKeywords": [
+          "ethanol",
+          "alcohol",
+          "supersaturation",
+          "potassium sulphate",
+          "seed",
+          "nuclei",
+          "uniform",
+          "turbidity"
+        ],
+        "examinerHint": "Consider crystal growth kinetics and why plain BaCl2 is slower or uneven."
+      }
+    ]
+  },
+  {
+    "id": "BP111P-3",
+    "code": "BP111P",
+    "semester": 1,
+    "subject": "Pharmaceutical Chemistry",
+    "title": "Limit test for Iron",
+    "status": "not_started",
+    "aim": "To determine whether trace iron impurity in the sample falls within the IP limit using the thioglycollic acid method.",
+    "steps": [
+      "Prepare Test (sample dissolved in 20 mL water) and Standard (2.0 mL standard iron solution diluted to 20 mL) in matched Nessler cylinders.",
+      "Add 2.0 mL of 20% w/v iron-free citric acid solution and 0.1 mL of thioglycollic acid to each cylinder.",
+      "Mix well, render alkaline with iron-free strong ammonia solution, and dilute to 50 mL with distilled water.",
+      "Allow to stand for 5 minutes and compare the purple-pink colour intensity vertically over a white tile."
+    ],
+    "viva": [
+      {
+        "id": "viva-3",
+        "difficulty": "Intermediate",
+        "question": "Why must citric acid be added before strong ammonia solution in the Limit Test for Iron?",
+        "expectedAnswer": "Citric acid forms a soluble complex with iron and interfering cations like calcium or magnesium, preventing iron from precipitating as insoluble ferric hydroxide when ammonia makes the solution alkaline.",
+        "keyKeywords": [
+          "complex",
+          "citric",
+          "hydroxide",
+          "precipitat",
+          "alkaline",
+          "ammonia",
+          "interfer"
+        ],
+        "examinerHint": "What happens to Fe3+ ions in alkaline ammonia if no chelating agent is present?"
+      }
+    ]
+  },
+  {
+    "id": "BP111P-4",
+    "code": "BP111P",
+    "semester": 1,
+    "subject": "Pharmaceutical Chemistry",
+    "title": "Limit test for Lead",
+    "status": "not_started",
+    "aim": "To perform the IP Limit Test for Lead using the dithizone (diphenylthiocarbazone) extraction method.",
+    "steps": [
+      "Perform entire extraction in a fume hood using lead-free glassware rinsed with warm dilute HNO3.",
+      "Transfer Test and Standard lead solutions into separate separating funnels and add ammonium citrate, hydroxylamine HCl, and phenol red indicator; adjust pH to ~9.5 with ammonia.",
+      "Add KCN masking solution and extract successively with 5 mL portions of dithizone-chloroform solution until the green dithizone layer remains unchanged.",
+      "Wash combined chloroform extracts with dilute nitric acid / ammoniacal cyanide wash as per IP and compare the violet-red colour against Standard."
+    ],
+    "viva": []
+  },
+  {
+    "id": "BP111P-5",
+    "code": "BP111P",
+    "semester": 1,
+    "subject": "Pharmaceutical Chemistry",
+    "title": "Limit test for arsenic",
+    "status": "not_started",
+    "aim": "To perform the IP Limit Test for Arsenic using the Gutzeit apparatus.",
+    "steps": [
+      "Pack the lower constriction of the glass tube lightly with lead acetate cotton wool to absorb any hydrogen sulphide.",
+      "Clamp a dry mercuric chloride paper disc flat between the upper rubber bungs.",
+      "Place Test solution (or 1.0 mL Standard Arsenic solution in parallel apparatus) into the wide-mouthed bottle with stannated HCl and 1 g KI.",
+      "Add 10 g arsenic-free granulated zinc, immediately insert the fitted glass tube, and immerse the bottle in a water bath at ~40 °C for 40 minutes.",
+      "Remove the HgCl2 paper immediately and compare stain intensity in daylight."
+    ],
+    "viva": [
+      {
+        "id": "viva-4",
+        "difficulty": "Advanced",
+        "question": "Explain the purpose of lead acetate cotton wool and stannated HCl in the Gutzeit apparatus.",
+        "expectedAnswer": "Lead acetate cotton wool traps interfering hydrogen sulphide (H2S) gas so it cannot stain the mercuric chloride paper. Stannated HCl (containing SnCl2) reduces pentavalent arsenic to trivalent arsenic and activates granulated zinc for steady hydrogen evolution.",
+        "keyKeywords": [
+          "hydrogen sulphide",
+          "h2s",
+          "trap",
+          "absorb",
+          "stannous",
+          "reduce",
+          "trivalent",
+          "arsine",
+          "zinc"
+        ],
+        "examinerHint": "Identify one gas-scavenging role and one redox/kinetic role."
+      }
+    ]
+  },
+  {
+    "id": "BP111P-6",
+    "code": "BP111P",
+    "semester": 1,
+    "subject": "Pharmaceutical Chemistry",
+    "title": "Preparation of Aluminium hydroxide",
+    "status": "not_started",
+    "aim": "To study and perform: Preparation of Aluminium hydroxide (BP111P, Semester 1, Syllabus p.64).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP111P-7",
+    "code": "BP111P",
+    "semester": 1,
+    "subject": "Pharmaceutical Chemistry",
+    "title": "Preparation of potash alum",
+    "status": "not_started",
+    "aim": "To study and perform: Preparation of potash alum (BP111P, Semester 1, Syllabus p.64).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP111P-8",
+    "code": "BP111P",
+    "semester": 1,
+    "subject": "Pharmaceutical Chemistry",
+    "title": "Preparation of ferrous sulphate",
+    "status": "not_started",
+    "aim": "To study and perform: Preparation of ferrous sulphate (BP111P, Semester 1, Syllabus p.64).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP111P-9",
+    "code": "BP111P",
+    "semester": 1,
+    "subject": "Pharmaceutical Chemistry",
+    "title": "Preparation of Magnesium sulphate from magnesium hydroxide or magnesium carbonate",
+    "status": "not_started",
+    "aim": "To study and perform: Preparation of Magnesium sulphate from magnesium hydroxide or magnesium carbonate (BP111P, Semester 1, Syllabus p.64).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP207P-1",
+    "code": "BP207P",
+    "semester": 2,
+    "subject": "Human Anatomy and Physiology",
+    "title": "Identification tests for proteins (Albumin and Casein)",
+    "status": "not_started",
+    "aim": "To study and perform: Identification tests for proteins (Albumin and Casein) (BP207P, Semester 2, Syllabus p.87).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP207P-2",
+    "code": "BP207P",
+    "semester": 2,
+    "subject": "Human Anatomy and Physiology",
+    "title": "Qualitative analysis of carbohydrates (Glucose, Fructose, Lactose, Sucrose, and Starch)",
+    "status": "not_started",
+    "aim": "To study and perform: Qualitative analysis of carbohydrates (Glucose, Fructose, Lactose, Sucrose, and Starch) (BP207P, Semester 2, Syllabus p.87).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP207P-3",
+    "code": "BP207P",
+    "semester": 2,
+    "subject": "Human Anatomy and Physiology",
+    "title": "Qualitative analysis of urine for normal and abnormal constituents",
+    "status": "not_started",
+    "aim": "To study and perform: Qualitative analysis of urine for normal and abnormal constituents (BP207P, Semester 2, Syllabus p.87).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP207P-4",
+    "code": "BP207P",
+    "semester": 2,
+    "subject": "Human Anatomy and Physiology",
+    "title": "Estimation of blood glucose",
+    "status": "not_started",
+    "aim": "To study and perform: Estimation of blood glucose (BP207P, Semester 2, Syllabus p.87).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP207P-5",
+    "code": "BP207P",
+    "semester": 2,
+    "subject": "Human Anatomy and Physiology",
+    "title": "Estimation of total cholesterol and HDL cholesterol",
+    "status": "not_started",
+    "aim": "To study and perform: Estimation of total cholesterol and HDL cholesterol (BP207P, Semester 2, Syllabus p.87).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP207P-6",
+    "code": "BP207P",
+    "semester": 2,
+    "subject": "Human Anatomy and Physiology",
+    "title": "Estimation of urea, creatinine, and uric acid in serum",
+    "status": "not_started",
+    "aim": "To study and perform: Estimation of urea, creatinine, and uric acid in serum (BP207P, Semester 2, Syllabus p.87).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP207P-7",
+    "code": "BP207P",
+    "semester": 2,
+    "subject": "Human Anatomy and Physiology",
+    "title": "Estimation of serum total protein and albumin",
+    "status": "not_started",
+    "aim": "To study and perform: Estimation of serum total protein and albumin (BP207P, Semester 2, Syllabus p.87).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP207P-8",
+    "code": "BP207P",
+    "semester": 2,
+    "subject": "Human Anatomy and Physiology",
+    "title": "Study of enzymatic hydrolysis of starch",
+    "status": "not_started",
+    "aim": "To study and perform: Study of enzymatic hydrolysis of starch (BP207P, Semester 2, Syllabus p.87).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP207P-9",
+    "code": "BP207P",
+    "semester": 2,
+    "subject": "Human Anatomy and Physiology",
+    "title": "Study of the effect of temperature on salivary amylase activity",
+    "status": "not_started",
+    "aim": "To study and perform: Study of the effect of temperature on salivary amylase activity (BP207P, Semester 2, Syllabus p.87).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP207P-10",
+    "code": "BP207P",
+    "semester": 2,
+    "subject": "Human Anatomy and Physiology",
+    "title": "Study of the effect of substrate concentration on salivary amylase activity",
+    "status": "not_started",
+    "aim": "To study and perform: Study of the effect of substrate concentration on salivary amylase activity (BP207P, Semester 2, Syllabus p.87).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP207P-11",
+    "code": "BP207P",
+    "semester": 2,
+    "subject": "Human Anatomy and Physiology",
+    "title": "Estimation of hemoglobin in blood by Sahli’s method / Cyanmethemoglobin method",
+    "status": "not_started",
+    "aim": "To study and perform: Estimation of hemoglobin in blood by Sahli’s method / Cyanmethemoglobin method (BP207P, Semester 2, Syllabus p.87).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP207P-12",
+    "code": "BP207P",
+    "semester": 2,
+    "subject": "Human Anatomy and Physiology",
+    "title": "Estimation of serum bilirubin (total and direct bilirubin)",
+    "status": "not_started",
+    "aim": "To study and perform: Estimation of serum bilirubin (total and direct bilirubin) (BP207P, Semester 2, Syllabus p.87).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP207P-13",
+    "code": "BP207P",
+    "semester": 2,
+    "subject": "Human Anatomy and Physiology",
+    "title": "Estimation of glycogen content",
+    "status": "not_started",
+    "aim": "To study and perform: Estimation of glycogen content (BP207P, Semester 2, Syllabus p.87).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP207P-14",
+    "code": "BP207P",
+    "semester": 2,
+    "subject": "Human Anatomy and Physiology",
+    "title": "Estimation of SGOT and SGPT",
+    "status": "not_started",
+    "aim": "To study and perform: Estimation of SGOT and SGPT (BP207P, Semester 2, Syllabus p.87).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP208P-1",
+    "code": "BP208P",
+    "semester": 2,
+    "subject": "Human Anatomy and Physiology",
+    "title": "Study of nervous system using specimens and models",
+    "status": "in_progress",
+    "aim": "To study the gross anatomy and functional subdivisions of the human central and peripheral nervous systems using anatomical models and charts.",
+    "steps": [
+      "Identify cerebral lobes (frontal, parietal, temporal, occipital), gyri, sulci, and the corpus callosum on the sagittal brain model.",
+      "Locate the diencephalon (thalamus, hypothalamus), brainstem (midbrain, pons, medulla oblongata), and cerebellum.",
+      "Trace the ventricles and meninges (dura mater, arachnoid mater, pia mater).",
+      "Examine the spinal cord cross-section to distinguish H-shaped grey matter (dorsal/ventral horns) from surrounding white matter tracts and dorsal/ventral nerve roots.",
+      "Sketch labelled diagrams in the practical record with primary physiological functions of each structure."
+    ],
+    "viva": []
+  },
+  {
+    "id": "BP208P-2",
+    "code": "BP208P",
+    "semester": 2,
+    "subject": "Human Anatomy and Physiology",
+    "title": "Study of respiratory system using models",
+    "status": "not_started",
+    "aim": "To identify the organs and structural features of the human respiratory system using anatomical models.",
+    "steps": [
+      "Trace the upper airway from nasal conchae and nasopharynx through the oropharynx and laryngopharynx.",
+      "Examine the larynx to identify thyroid, cricoid, and epiglottic cartilages plus vocal folds.",
+      "Observe C-shaped hyaline cartilage rings on the trachea and trace bifurcation at the carina into right (wider, steeper) and left primary bronchi.",
+      "Count lung lobes (right lung: 3 lobes separated by horizontal & oblique fissures; left lung: 2 lobes + cardiac notch).",
+      "Inspect the alveolar cluster model showing Type I/II pneumocytes and pulmonary capillary network."
+    ],
+    "viva": []
+  },
+  {
+    "id": "BP208P-3",
+    "code": "BP208P",
+    "semester": 2,
+    "subject": "Human Anatomy and Physiology",
+    "title": "Study of gastrointestinal system using models",
+    "status": "not_started",
+    "aim": "To study the anatomy of the human gastrointestinal tract and accessory digestive organs using anatomical models.",
+    "steps": [
+      "Identify oral cavity structures, salivary glands (parotid, submandibular, sublingual), and oesophagus.",
+      "Examine stomach regions (cardia, fundus, body, pylorus), lesser/greater curvatures, and internal rugae.",
+      "Trace the three segments of the small intestine: duodenum (C-shaped receiving bile/pancreatic ducts), jejunum, and ileum (terminating at ileocaecal valve).",
+      "Identify caecum, appendix, ascending/transverse/descending/sigmoid colon, rectum, and anal canal.",
+      "Locate liver lobes, gallbladder, cystic/common bile duct, and pancreas on the accessory organ model."
+    ],
+    "viva": []
+  },
+  {
+    "id": "BP208P-4",
+    "code": "BP208P",
+    "semester": 2,
+    "subject": "Human Anatomy and Physiology",
+    "title": "Study of reproductive system using models",
+    "status": "not_started",
+    "aim": "To identify the primary and accessory organs of the male and female reproductive systems using anatomical models.",
+    "steps": [
+      "On the male model, identify testes, epididymis, vas deferens, seminal vesicles, prostate gland, bulbourethral glands, and urethra.",
+      "On the female model, identify ovaries, fimbriae, uterine (Fallopian) tubes, uterus (fundus, body, cervix), endometrium/myometrium, and vagina.",
+      "Note anatomical relationships to the urinary bladder and rectum in both sagittal planes.",
+      "Record structural features and endocrine feedback pathways in the practical manual."
+    ],
+    "viva": []
+  },
+  {
+    "id": "BP208P-5",
+    "code": "BP208P",
+    "semester": 2,
+    "subject": "Human Anatomy and Physiology",
+    "title": "Demonstration of general neurological examination",
+    "status": "in_progress",
+    "aim": "To demonstrate and record the steps of a standard general neurological examination on a healthy volunteer.",
+    "steps": [
+      "Assess orientation to person, place, and time (Glasgow Coma Scale / mini-mental check).",
+      "Check pupillary light reflex (CN II afferent, CN III efferent) and extraocular H-pattern tracking (CN III, IV, VI).",
+      "Test facial sensation and motor symmetry (CN V, VII), gag/palatal elevation (CN IX, X), and tongue protrusion (CN XII).",
+      "Evaluate muscle power (MRC 0–5 scale) in upper and lower limbs and cerebellar finger-to-nose coordination + Romberg balance test.",
+      "Assess light touch and vibration sense (128 Hz tuning fork over bony prominences)."
+    ],
+    "viva": []
+  },
+  {
+    "id": "BP208P-6",
+    "code": "BP208P",
+    "semester": 2,
+    "subject": "Human Anatomy and Physiology",
+    "title": "Demonstration of function of olfactory nerve",
+    "status": "not_started",
+    "aim": "To demonstrate and evaluate the sensory function of the olfactory nerve (Cranial Nerve I).",
+    "steps": [
+      "Confirm patency of each nostril by asking the subject to occlude one nostril and breathe gently.",
+      "Ask the subject to close both eyes and occlude the left nostril.",
+      "Hold an open vial of clove or peppermint oil ~2–3 cm beneath the right nostril and ask the subject to inhale gently and identify the odour.",
+      "Repeat using a different scent on the left nostril after a 30-second washout interval.",
+      "Record ability to detect and correctly identify each scent bilaterally."
+    ],
+    "viva": [
+      {
+        "id": "viva-8",
+        "difficulty": "Beginner",
+        "question": "Why are pungent vapours like ammonia avoided when testing Cranial Nerve I (Olfactory Nerve)?",
+        "expectedAnswer": "Ammonia irritates nasal mucosa and stimulates pain receptors carried by the Trigeminal Nerve (CN V) rather than true olfactory receptors of CN I, giving a false positive result.",
+        "keyKeywords": [
+          "trigeminal",
+          "cn v",
+          "irritat",
+          "pain",
+          "false",
+          "non-irritating"
+        ],
+        "examinerHint": "Which other cranial nerve innervates nasal mucosal pain sensation?"
+      }
+    ]
+  },
+  {
+    "id": "BP208P-7",
+    "code": "BP208P",
+    "semester": 2,
+    "subject": "Human Anatomy and Physiology",
+    "title": "Examination of different types of taste",
+    "status": "not_started",
+    "aim": "To examine and map the four basic taste modalities across different regions of the human tongue.",
+    "steps": [
+      "Ask the subject to rinse mouth thoroughly with potable water and dry the protruded tongue gently with clean gauze.",
+      "Apply one drop of test solution using a fresh cotton bud to the tip, lateral margins, and posterior dorsum without letting the subject retract the tongue.",
+      "Ask the subject to point to the perceived taste on a printed card (Sweet / Salty / Sour / Bitter) before speaking.",
+      "Rinse mouth thoroughly with water and wait 1 minute before testing the next solution (test bitter last).",
+      "Record response latency and regional sensitivity."
+    ],
+    "viva": []
+  },
+  {
+    "id": "BP208P-8",
+    "code": "BP208P",
+    "semester": 2,
+    "subject": "Human Anatomy and Physiology",
+    "title": "Demonstration of visual acuity",
+    "status": "not_started",
+    "aim": "To determine distant visual acuity using a Snellen chart and near visual acuity using a Jaeger chart.",
+    "steps": [
+      "Seat the subject at exactly 6 metres (20 feet) from a well-lit Snellen chart at eye level.",
+      "Occlude the left eye gently without pressing on the eyeball and ask the subject to read lines top-to-bottom with the right eye.",
+      "Record the smallest line read completely (e.g., 6/6 or 6/9). If wearing spectacles, record both unaided and aided acuity.",
+      "Repeat for the left eye, then test binocular vision.",
+      "Hold Jaeger card at 35 cm under good light to record near vision (e.g., N6 / J1)."
+    ],
+    "viva": [
+      {
+        "id": "viva-12",
+        "difficulty": "Intermediate",
+        "question": "What does a Snellen visual acuity score of 6/18 mean clinically?",
+        "expectedAnswer": "6/18 means the patient can read at 6 metres what a person with normal emmetropic vision can clearly read from 18 metres away, indicating reduced distant visual acuity.",
+        "keyKeywords": [
+          "6 metres",
+          "18 metres",
+          "normal",
+          "reduced",
+          "distance"
+        ],
+        "examinerHint": "Numerator is test distance; denominator is normal reference distance."
+      }
+    ]
+  },
+  {
+    "id": "BP208P-9",
+    "code": "BP208P",
+    "semester": 2,
+    "subject": "Human Anatomy and Physiology",
+    "title": "Demonstration of reflex activity",
+    "status": "not_started",
+    "aim": "To demonstrate superficial (plantar, abdominal) and deep tendon reflexes (knee jerk, ankle jerk, biceps jerk) in a human subject.",
+    "steps": [
+      "For Knee Jerk (L2–L4): Seat the subject with legs hanging freely or cross one leg over the other; palpate patellar tendon below the patella and strike briskly with the hammer.",
+      "For Biceps Jerk (C5–C6): Support the slightly flexed forearm, place thumb over the biceps tendon in the cubital fossa, and strike your thumb.",
+      "For Ankle Jerk (S1–S2): Slightly dorsiflex the foot and strike the Achilles tendon.",
+      "For Plantar Reflex (L5–S1): Stroke the lateral sole from heel toward little toe and medially across the ball of the foot using a blunt tip.",
+      "Grade deep tendon reflexes on the 0 to 4+ scale (2+ = normal brisk)."
+    ],
+    "viva": [
+      {
+        "id": "viva-10",
+        "difficulty": "Intermediate",
+        "question": "What is Jendrassik’s reinforcement manoeuvre and when is it used during the knee jerk test?",
+        "expectedAnswer": "Jendrassik’s manoeuvre consists of interlocking flexed fingers and pulling hands apart against resistance while distracting the subject. It reduces cortical inhibition on spinal alpha motor neurons to reveal a sluggish deep tendon reflex.",
+        "keyKeywords": [
+          "interlock",
+          "pull",
+          "distract",
+          "inhibition",
+          "motor",
+          "sluggish",
+          "knee"
+        ],
+        "examinerHint": "How do you relax a tense patient while eliciting a patellar reflex?"
+      }
+    ]
+  },
+  {
+    "id": "BP208P-10",
+    "code": "BP208P",
+    "semester": 2,
+    "subject": "Human Anatomy and Physiology",
+    "title": "Recording of body temperature",
+    "status": "not_started",
+    "aim": "To record human body temperature accurately using clinical digital and glass/infrared thermometers.",
+    "steps": [
+      "Sanitize the thermometer probe with a 70% alcohol swab and allow it to air-dry.",
+      "For oral recording, place the probe tip under the tongue in the posterior sublingual pocket; instruct subject to keep lips closed and breathe through the nose until beep (~60 s).",
+      "Record temperature in both °C and °F.",
+      "Sanitize probe and repeat in the dry axilla (held firmly against chest wall) for comparison.",
+      "Compare readings against normal physiological reference ranges."
+    ],
+    "viva": []
+  },
+  {
+    "id": "BP208P-11",
+    "code": "BP208P",
+    "semester": 2,
+    "subject": "Human Anatomy and Physiology",
+    "title": "Determination of tidal volume and vital capacity",
+    "status": "in_progress",
+    "aim": "To determine Tidal Volume (TV) and Vital Capacity (VC) using a student wet/dry spirometer.",
+    "steps": [
+      "Zero the spirometer pointer and attach a clean disposable mouthpiece; apply a nose clip to the standing subject.",
+      "For Tidal Volume: Ask the subject to breathe quietly; inhale normally and exhale passively into the spirometer mouthpiece; repeat 3 times and average.",
+      "Reset spirometer to zero. Instruct subject to take the deepest possible inspiration outside the tube, seal lips tightly around mouthpiece, and exhale maximally and steadily until no more air can be expelled.",
+      "Record the highest of three consistent Vital Capacity trials.",
+      "Convert ambient volume readings to BTPS if required by laboratory chart."
+    ],
+    "viva": [
+      {
+        "id": "viva-9",
+        "difficulty": "Intermediate",
+        "question": "Define Vital Capacity and write its relation to Tidal Volume, IRV, and ERV.",
+        "expectedAnswer": "Vital Capacity (VC) is the maximum volume of air that can be forcefully exhaled after a maximal inspiration. Mathematically, VC = TV + IRV + ERV (typically 3.5 to 4.8 L in healthy adults).",
+        "keyKeywords": [
+          "maximum",
+          "inspiration",
+          "exhal",
+          "tv",
+          "irv",
+          "erv",
+          "tidal"
+        ],
+        "examinerHint": "Include the three lung volumes summed inside VC."
+      }
+    ]
+  },
+  {
+    "id": "BP208P-12",
+    "code": "BP208P",
+    "semester": 2,
+    "subject": "Human Anatomy and Physiology",
+    "title": "Recording of body mass index (BMI)",
+    "status": "not_started",
+    "aim": "To record height and body weight accurately and calculate Body Mass Index (BMI) with clinical classification.",
+    "steps": [
+      "Calibrate weighing scale to zero on a flat floor; ask subject to remove shoes and heavy outer garments.",
+      "Measure standing height with heels, buttocks, and occiput touching the stadiometer vertical rod (Frankfurt plane).",
+      "Record weight to the nearest 0.1 kg and height in metres.",
+      "Compute BMI = Weight (kg) / (Height (m))² and compare against both WHO global and Asia-Pacific cut-offs."
+    ],
+    "viva": []
+  },
+  {
+    "id": "BP208P-13",
+    "code": "BP208P",
+    "semester": 2,
+    "subject": "Human Anatomy and Physiology",
+    "title": "Study of family planning devices and pregnancy diagnosis tests",
+    "status": "not_started",
+    "aim": "To study common family planning devices and understand the principle of immunological pregnancy diagnosis tests.",
+    "steps": [
+      "Inspect and classify displayed contraceptive methods into barrier, hormonal (combined/progestin-only), intrauterine (Cu-T / LNG-IUS), and permanent categories.",
+      "Note mechanism of action, Pearl Index efficacy, and patient counselling points for each.",
+      "Perform simulated pregnancy test: add 3 drops of control sample into the \"S\" well of the cassette and wait 3–5 minutes.",
+      "Interpret Control (C) and Test (T) bands cleanly."
+    ],
+    "viva": []
+  },
+  {
+    "id": "BP208P-14",
+    "code": "BP208P",
+    "semester": 2,
+    "subject": "Human Anatomy and Physiology",
+    "title": "Understanding pathophysiology of IBD, peptic ulcer, jaundice, hepatitis, typhoid, asthma, tuberculosis, diabetes, and thyroid disorders through case files / case reports",
+    "status": "not_started",
+    "aim": "To analyse the pathophysiology of IBD, peptic ulcer, jaundice, hepatitis, typhoid, asthma, tuberculosis, diabetes, and thyroid disorders using clinical case files.",
+    "steps": [
+      "Review assigned case file demographics, chief complaints, vitals, and lab values (LFTs, Widal/blood culture, spirometry, HbA1c, TSH/free T4, sputum AFB).",
+      "Identify the primary affected organ system and trace the step-by-step pathophysiological cascade.",
+      "Differentiate key look-alike presentations (e.g., Crohn’s disease vs ulcerative colitis in IBD; pre-hepatic vs hepatic vs obstructive jaundice; Type 1 vs Type 2 diabetes).",
+      "Summarize diagnostic markers and rational pharmacotherapy targets for each case."
+    ],
+    "viva": []
+  },
+  {
+    "id": "BP208P-15",
+    "code": "BP208P",
+    "semester": 2,
+    "subject": "Human Anatomy and Physiology",
+    "title": "Hands-on training in cardiopulmonary resuscitation (CPR)",
+    "status": "not_started",
+    "aim": "To demonstrate high-quality adult Cardiopulmonary Resuscitation (CPR) steps on a training manikin as per AHA BLS guidelines.",
+    "steps": [
+      "Ensure scene safety, check responsiveness (\"Are you okay?\"), and call emergency medical services + request an AED immediately.",
+      "Check carotid pulse and normal breathing simultaneously for no more than 10 seconds.",
+      "Place heel of one hand on the lower half of the sternum, interlock second hand, keep elbows locked, and perform 30 chest compressions at 100–120 compressions/min to a depth of 5–6 cm allowing full chest recoil.",
+      "Open airway via head-tilt chin-lift and deliver 2 rescue breaths (1 second each, watching visible chest rise) using a pocket mask.",
+      "Continue 30:2 cycles minimizing interruptions (<10 seconds) and follow training AED voice prompts as soon as pads are applied."
+    ],
+    "viva": [
+      {
+        "id": "viva-11",
+        "difficulty": "Beginner",
+        "question": "State the standard adult BLS CPR compression-to-ventilation ratio, target compression rate, and depth.",
+        "expectedAnswer": "For single-rescuer adult BLS, deliver 30 chest compressions followed by 2 rescue breaths (30:2) at a rate of 100–120 compressions per minute and a depth of 5–6 cm, allowing full chest recoil.",
+        "keyKeywords": [
+          "30",
+          "2",
+          "100",
+          "120",
+          "5",
+          "6",
+          "recoil",
+          "cm"
+        ],
+        "examinerHint": "Recall the AHA numbers: ratio, rate per minute, and depth in centimetres."
+      }
+    ]
+  },
+  {
+    "id": "BP209P-1",
+    "code": "BP209P",
+    "semester": 2,
+    "subject": "Pharmaceutical Chemistry",
+    "title": "Systematic qualitative analysis of minimum five water-insoluble or water-immiscible unknown organic compounds from different chemical classes: preliminary tests (colour, odour, solubility, aromaticity, saturation/unsaturation)",
+    "status": "not_started",
+    "aim": "To study and perform: Systematic qualitative analysis of minimum five water-insoluble or water-immiscible unknown organic compounds from different chemical classes: preliminary tests (colour, odour, solubility, aromaticity, saturation/unsaturation) (BP209P, Semester 2, Syllabus p.91).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP209P-2",
+    "code": "BP209P",
+    "semester": 2,
+    "subject": "Pharmaceutical Chemistry",
+    "title": "Detection of elements such as nitrogen, sulphur and halogens by Lassaigne’s test",
+    "status": "not_started",
+    "aim": "To study and perform: Detection of elements such as nitrogen, sulphur and halogens by Lassaigne’s test (BP209P, Semester 2, Syllabus p.91).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP209P-3",
+    "code": "BP209P",
+    "semester": 2,
+    "subject": "Pharmaceutical Chemistry",
+    "title": "Functional group tests for phenols, amides, amines, carboxylic acids, aldehydes and ketones, alcohols, esters, aromatic and halogenated hydrocarbons and nitro compounds",
+    "status": "not_started",
+    "aim": "To study and perform: Functional group tests for phenols, amides, amines, carboxylic acids, aldehydes and ketones, alcohols, esters, aromatic and halogenated hydrocarbons and nitro compounds (BP209P, Semester 2, Syllabus p.91).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP209P-4",
+    "code": "BP209P",
+    "semester": 2,
+    "subject": "Pharmaceutical Chemistry",
+    "title": "Preparation of derivatives and confirmation of unknown organic compound by melting point / boiling point",
+    "status": "not_started",
+    "aim": "To study and perform: Preparation of derivatives and confirmation of unknown organic compound by melting point / boiling point (BP209P, Semester 2, Syllabus p.91).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP209P-5",
+    "code": "BP209P",
+    "semester": 2,
+    "subject": "Pharmaceutical Chemistry",
+    "title": "Building molecular models using ball-and-stick models",
+    "status": "not_started",
+    "aim": "To study and perform: Building molecular models using ball-and-stick models (BP209P, Semester 2, Syllabus p.91).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP209P-6",
+    "code": "BP209P",
+    "semester": 2,
+    "subject": "Pharmaceutical Chemistry",
+    "title": "Purification of three organic compounds by crystallization",
+    "status": "not_started",
+    "aim": "To study and perform: Purification of three organic compounds by crystallization (BP209P, Semester 2, Syllabus p.91).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP210P-1",
+    "code": "BP210P",
+    "semester": 2,
+    "subject": "Pharmacognosy",
+    "title": "Chemical tests for identification of Agar, Acacia, Tragacanth, Honey",
+    "status": "not_started",
+    "aim": "To study and perform: Chemical tests for identification of Agar, Acacia, Tragacanth, Honey (BP210P, Semester 2, Syllabus p.93).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP210P-2",
+    "code": "BP210P",
+    "semester": 2,
+    "subject": "Pharmacognosy",
+    "title": "Chemical tests for identification of Castor oil, Olive oil, Wool fat, Beeswax",
+    "status": "not_started",
+    "aim": "To study and perform: Chemical tests for identification of Castor oil, Olive oil, Wool fat, Beeswax (BP210P, Semester 2, Syllabus p.93).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP210P-3",
+    "code": "BP210P",
+    "semester": 2,
+    "subject": "Pharmacognosy",
+    "title": "Chemical tests for identification of Asafoetida, Catechu, Aloe",
+    "status": "not_started",
+    "aim": "To study and perform: Chemical tests for identification of Asafoetida, Catechu, Aloe (BP210P, Semester 2, Syllabus p.93).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP210P-4",
+    "code": "BP210P",
+    "semester": 2,
+    "subject": "Pharmacognosy",
+    "title": "Transverse section and powder microscopy of a vinca leaf",
+    "status": "not_started",
+    "aim": "To study and perform: Transverse section and powder microscopy of a vinca leaf (BP210P, Semester 2, Syllabus p.93).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP210P-5",
+    "code": "BP210P",
+    "semester": 2,
+    "subject": "Pharmacognosy",
+    "title": "Transverse section and powder microscopy of a cinnamon bark",
+    "status": "not_started",
+    "aim": "To study and perform: Transverse section and powder microscopy of a cinnamon bark (BP210P, Semester 2, Syllabus p.93).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP210P-6",
+    "code": "BP210P",
+    "semester": 2,
+    "subject": "Pharmacognosy",
+    "title": "Transverse section and powder microscopy of a fennel fruit",
+    "status": "not_started",
+    "aim": "To study and perform: Transverse section and powder microscopy of a fennel fruit (BP210P, Semester 2, Syllabus p.93).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP210P-7",
+    "code": "BP210P",
+    "semester": 2,
+    "subject": "Pharmacognosy",
+    "title": "Transverse section and powder microscopy of a clove flower bud",
+    "status": "not_started",
+    "aim": "To study and perform: Transverse section and powder microscopy of a clove flower bud (BP210P, Semester 2, Syllabus p.93).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP210P-8",
+    "code": "BP210P",
+    "semester": 2,
+    "subject": "Pharmacognosy",
+    "title": "Transverse section and powder microscopy of a Tulsi stem",
+    "status": "not_started",
+    "aim": "To study and perform: Transverse section and powder microscopy of a Tulsi stem (BP210P, Semester 2, Syllabus p.93).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP210P-9",
+    "code": "BP210P",
+    "semester": 2,
+    "subject": "Pharmacognosy",
+    "title": "Transverse section and powder microscopy of Liquorice roots",
+    "status": "not_started",
+    "aim": "To study and perform: Transverse section and powder microscopy of Liquorice roots (BP210P, Semester 2, Syllabus p.93).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP210P-10",
+    "code": "BP210P",
+    "semester": 2,
+    "subject": "Pharmacognosy",
+    "title": "Study of effect of different extraction techniques on yield of crude extract (maceration, decoction, soxhlation)",
+    "status": "not_started",
+    "aim": "To study and perform: Study of effect of different extraction techniques on yield of crude extract (maceration, decoction, soxhlation) (BP210P, Semester 2, Syllabus p.93).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP210P-11",
+    "code": "BP210P",
+    "semester": 2,
+    "subject": "Pharmacognosy",
+    "title": "Isolation of volatile oil and its TLC",
+    "status": "not_started",
+    "aim": "To study and perform: Isolation of volatile oil and its TLC (BP210P, Semester 2, Syllabus p.93).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP210P-12",
+    "code": "BP210P",
+    "semester": 2,
+    "subject": "Pharmacognosy",
+    "title": "Isolation of caffeine from tea",
+    "status": "not_started",
+    "aim": "To study and perform: Isolation of caffeine from tea (BP210P, Semester 2, Syllabus p.93).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP210P-13",
+    "code": "BP210P",
+    "semester": 2,
+    "subject": "Pharmacognosy",
+    "title": "Isolation of Hesperidin from lemon peel",
+    "status": "not_started",
+    "aim": "To study and perform: Isolation of Hesperidin from lemon peel (BP210P, Semester 2, Syllabus p.93).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP210P-14",
+    "code": "BP210P",
+    "semester": 2,
+    "subject": "Pharmacognosy",
+    "title": "Isolation of Glycyrrhizin from liquorice roots",
+    "status": "not_started",
+    "aim": "To study and perform: Isolation of Glycyrrhizin from liquorice roots (BP210P, Semester 2, Syllabus p.93).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP210P-15",
+    "code": "BP210P",
+    "semester": 2,
+    "subject": "Pharmacognosy",
+    "title": "Isolation of Pectin from orange peel",
+    "status": "not_started",
+    "aim": "To study and perform: Isolation of Pectin from orange peel (BP210P, Semester 2, Syllabus p.93).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP210P-16",
+    "code": "BP210P",
+    "semester": 2,
+    "subject": "Pharmacognosy",
+    "title": "Experiential learning-based experiment involving evaluation and comparison of field/market-collected herbal raw materials with Pharmacopoeial standards",
+    "status": "not_started",
+    "aim": "To study and perform: Experiential learning-based experiment involving evaluation and comparison of field/market-collected herbal raw materials with Pharmacopoeial standards (BP210P, Semester 2, Syllabus p.93).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP211P-1",
+    "code": "BP211P",
+    "semester": 2,
+    "subject": "Pharmaceutics",
+    "title": "Determination of surface tension of given liquids by drop count method and drop weight method",
+    "status": "not_started",
+    "aim": "To study and perform: Determination of surface tension of given liquids by drop count method and drop weight method (BP211P, Semester 2, Syllabus p.95).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP211P-2",
+    "code": "BP211P",
+    "semester": 2,
+    "subject": "Pharmaceutics",
+    "title": "Determination of critical micellar concentration (CMC) of surfactants",
+    "status": "not_started",
+    "aim": "To study and perform: Determination of critical micellar concentration (CMC) of surfactants (BP211P, Semester 2, Syllabus p.95).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP211P-3",
+    "code": "BP211P",
+    "semester": 2,
+    "subject": "Pharmaceutics",
+    "title": "Determination of viscosity of liquids using Ostwald’s viscometer and Brookfield viscometer",
+    "status": "not_started",
+    "aim": "To study and perform: Determination of viscosity of liquids using Ostwald’s viscometer and Brookfield viscometer (BP211P, Semester 2, Syllabus p.95).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP211P-4",
+    "code": "BP211P",
+    "semester": 2,
+    "subject": "Pharmaceutics",
+    "title": "Determination of HLB value of a surfactant",
+    "status": "not_started",
+    "aim": "To study and perform: Determination of HLB value of a surfactant (BP211P, Semester 2, Syllabus p.95).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP211P-5",
+    "code": "BP211P",
+    "semester": 2,
+    "subject": "Pharmaceutics",
+    "title": "Calculation of isotonicity by different methods (Sodium Chloride Equivalent Method)",
+    "status": "not_started",
+    "aim": "To study and perform: Calculation of isotonicity by different methods (Sodium Chloride Equivalent Method) (BP211P, Semester 2, Syllabus p.95).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP211P-6",
+    "code": "BP211P",
+    "semester": 2,
+    "subject": "Pharmaceutics",
+    "title": "Determination of particle size and particle size distribution using sieving method",
+    "status": "not_started",
+    "aim": "To study and perform: Determination of particle size and particle size distribution using sieving method (BP211P, Semester 2, Syllabus p.95).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP211P-7",
+    "code": "BP211P",
+    "semester": 2,
+    "subject": "Pharmaceutics",
+    "title": "Determination of particle size and particle size distribution using microscopic method",
+    "status": "not_started",
+    "aim": "To study and perform: Determination of particle size and particle size distribution using microscopic method (BP211P, Semester 2, Syllabus p.95).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP211P-8",
+    "code": "BP211P",
+    "semester": 2,
+    "subject": "Pharmaceutics",
+    "title": "Determination of densities and derived properties of powders (bulk density, tapped density, Hausner ratio, Carr’s compressibility index), true density, and porosity",
+    "status": "not_started",
+    "aim": "To study and perform: Determination of densities and derived properties of powders (bulk density, tapped density, Hausner ratio, Carr’s compressibility index), true density, and porosity (BP211P, Semester 2, Syllabus p.95).",
+    "steps": [],
+    "viva": [
+      {
+        "id": "viva-13",
+        "difficulty": "Advanced",
+        "question": "How are Carr’s Compressibility Index and Hausner Ratio calculated, and what values indicate good powder flow?",
+        "expectedAnswer": "Carr’s Index = [(Tapped Density − Bulk Density) / Tapped Density] × 100, and Hausner Ratio = Tapped Density / Bulk Density. Carr’s Index ≤ 15% and Hausner Ratio ≤ 1.18 indicate good-to-excellent flow.",
+        "keyKeywords": [
+          "tapped",
+          "bulk",
+          "100",
+          "hausner",
+          "15",
+          "1.18",
+          "flow"
+        ],
+        "examinerHint": "Compare tapped vs bulk density in both ratios."
+      }
+    ]
+  },
+  {
+    "id": "BP211P-9",
+    "code": "BP211P",
+    "semester": 2,
+    "subject": "Pharmaceutics",
+    "title": "Determination of angle of repose and influence of glidants on angle of repose",
+    "status": "not_started",
+    "aim": "To study and perform: Determination of angle of repose and influence of glidants on angle of repose (BP211P, Semester 2, Syllabus p.95).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP211P-10",
+    "code": "BP211P",
+    "semester": 2,
+    "subject": "Pharmaceutics",
+    "title": "Determination of solubility of a drug at different pH/buffer systems at room temperature",
+    "status": "not_started",
+    "aim": "To study and perform: Determination of solubility of a drug at different pH/buffer systems at room temperature (BP211P, Semester 2, Syllabus p.95).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP211P-11",
+    "code": "BP211P",
+    "semester": 2,
+    "subject": "Pharmaceutics",
+    "title": "Determination of partition coefficient of a drug in n-octanol and water system",
+    "status": "not_started",
+    "aim": "To study and perform: Determination of partition coefficient of a drug in n-octanol and water system (BP211P, Semester 2, Syllabus p.95).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP211P-12",
+    "code": "BP211P",
+    "semester": 2,
+    "subject": "Pharmaceutics",
+    "title": "Determination of partition coefficient of a drug in benzene and water system",
+    "status": "not_started",
+    "aim": "To study and perform: Determination of partition coefficient of a drug in benzene and water system (BP211P, Semester 2, Syllabus p.95).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP211P-13",
+    "code": "BP211P",
+    "semester": 2,
+    "subject": "Pharmaceutics",
+    "title": "Determination of critical solution temperature and composition of phenol–water system",
+    "status": "not_started",
+    "aim": "To study and perform: Determination of critical solution temperature and composition of phenol–water system (BP211P, Semester 2, Syllabus p.95).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP211P-14",
+    "code": "BP211P",
+    "semester": 2,
+    "subject": "Pharmaceutics",
+    "title": "Determination of specific surface area of charcoal by adsorption of acetic acid on activated charcoal",
+    "status": "not_started",
+    "aim": "To study and perform: Determination of specific surface area of charcoal by adsorption of acetic acid on activated charcoal (BP211P, Semester 2, Syllabus p.95).",
+    "steps": [],
+    "viva": []
+  },
+  {
+    "id": "BP211P-15",
+    "code": "BP211P",
+    "semester": 2,
+    "subject": "Pharmaceutics",
+    "title": "Determination of buffer capacity at various stages of titration of a weak acid against a strong base and determination of pKa",
+    "status": "not_started",
+    "aim": "To study and perform: Determination of buffer capacity at various stages of titration of a weak acid against a strong base and determination of pKa (BP211P, Semester 2, Syllabus p.95).",
+    "steps": [],
+    "viva": []
+  }
+]
